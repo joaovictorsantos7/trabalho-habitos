@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Conteúdo Gratuito - Hábitos Saudáveis</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand:#1abc9c;
+      --dark:#0b132b;
+      --light:#ffffff;
+      --muted:#8da0ae;
+    }
+
+    .topbar{ background:#0f1c2f; color:#cfe1ef; font-size:.925rem; }
+    .topbar a{ color:#cfe1ef; text-decoration:none; }
+    .topbar a:hover{ color:var(--brand); }
+
+    .navbar-brand{ font-weight:800; letter-spacing:.5px; }
+    .navbar-brand .dot{ color:var(--brand); }
+
+    .navbar-transparent{ background:rgba(11,19,43,.15); backdrop-filter:saturate(180%) blur(8px); }
+    .navbar-solid{ background:#0f1c2f !important; box-shadow:0 6px 24px rgba(0,0,0,.25); }
+
+    .navbar .nav-link{ color:var(--light); font-weight:600; padding:.75rem 1rem; }
+    .navbar .nav-link:hover{ color:var(--brand); }
+
+    body{ padding-top:122px; background:#f5f7f9; }
+    @media(max-width:991.98px){ body{ padding-top:96px; } }
+
+    .hero{
+      background:linear-gradient(180deg, rgba(11,19,43,.75), rgba(11,19,43,.85)),
+                 url('https://images.unsplash.com/photo-1554284126-aa88f22d8b74?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      color:#fff; text-align:center; padding:6rem 1rem 4rem;
+    }
+    .hero h1{ font-weight:900; }
+    .hero p{ color:#d6e9f5; max-width:700px; margin:0 auto; }
+
+    .card-content{ border:0; border-radius:1rem; box-shadow:0 10px 25px rgba(0,0,0,.08); overflow:hidden; transition:.3s; }
+    .card-content:hover{ transform:translateY(-5px); box-shadow:0 15px 30px rgba(0,0,0,.12); }
+    .card-content img{ height:180px; object-fit:cover; }
+    footer{ background:#0f1c2f; color:#e2e8f0; text-align:center; padding:1rem; }
+  </style>
+</head>
+
+<body>
+  <!-- Topbar -->
+  <div class="topbar py-2 d-none d-lg-block fixed-top">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex gap-4 align-items-center">
+        <span><i class="fa-solid fa-phone me-2"></i>(11) 93247-9833</span>
+        <a href="mailto:contato@seudominio.com"><i class="fa-solid fa-envelope me-2"></i>contato@seudominio.com</a>
+        <span><i class="fa-solid fa-location-dot me-2"></i>São Paulo / Itapevi</span>
+      </div>
+      <div class="d-flex gap-3">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top navbar-transparent">
+    <div class="container">
+      <a class="navbar-brand text-white" href="menu habitos.html">
+        Hábitos<span class="dot">Saudáveis</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse d-none d-lg-flex">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="menu habitos.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="site exper.html">Experimento</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link active" href="conteudo.html">Conteúdo Gratuito</a></li>
+          <li class="nav-item"><a class="nav-link" href="ebook.html">Ebook</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Conteúdo Gratuito</h1>
+      <p>Aprenda mais sobre alimentação, exercícios, sono e bem-estar com nossos materiais gratuitos.</p>
+    </div>
+  </section>
+
+  <!-- Seção de conteúdos -->
+  <main class="container py-5">
+    <div class="row g-4">
+      <!-- Cartão 1 -->
+      <div class="col-md-4">
+        <div class="card card-content">
+          <img src="https://images.unsplash.com/photo-1510626176961-4b37d6af8d8b?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Alimentação">
+          <div class="card-body">
+            <h5 class="card-title">Guia de Alimentação Equilibrada</h5>
+            <p class="card-text text-muted small">Aprenda como montar pratos saudáveis com alimentos acessíveis e ricos em nutrientes.</p>
+            <a href="#" class="btn btn-outline-success btn-sm">Ler mais</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cartão 2 -->
+      <div class="col-md-4">
+        <div class="card card-content">
+          <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Exercícios">
+          <div class="card-body">
+            <h5 class="card-title">Exercícios Fáceis em Casa</h5>
+            <p class="card-text text-muted small">Rotina rápida para melhorar o condicionamento físico e manter o corpo ativo.</p>
+            <a href="#" class="btn btn-outline-success btn-sm">Ver treino</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cartão 3 -->
+      <div class="col-md-4">
+        <div class="card card-content">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Saúde Mental">
+          <div class="card-body">
+            <h5 class="card-title">Saúde Mental e Bem-Estar</h5>
+            <p class="card-text text-muted small">Técnicas simples de relaxamento e controle da ansiedade para o dia a dia.</p>
+            <a href="#" class="btn btn-outline-success btn-sm">Ler dicas</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cartão 4 -->
+      <div class="col-md-4">
+        <div class="card card-content">
+          <img src="https://images.unsplash.com/photo-1599940824399-b87987ceb72a?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Sono">
+          <div class="card-body">
+            <h5 class="card-title">Guia do Sono Perfeito</h5>
+            <p class="card-text text-muted small">Descubra o que atrapalha seu descanso e como dormir melhor naturalmente.</p>
+            <a href="#" class="btn btn-outline-success btn-sm">Ver guia</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cartão 5 -->
+      <div class="col-md-4">
+        <div class="card card-content">
+          <img src="https://images.unsplash.com/photo-1534471234621-81c0d45d4ca7?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Hidratação">
+          <div class="card-body">
+            <h5 class="card-title">Importância da Hidratação</h5>
+            <p class="card-text text-muted small">Entenda como a água é essencial para o bom funcionamento do corpo.</p>
+            <a href="#" class="btn btn-outline-success btn-sm">Saiba mais</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cartão 6 -->
+      <div class="col-md-4">
+        <div class="card card-content">
+          <img src="https://images.unsplash.com/photo-1594737625785-c0f27b51334b?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Dicas de rotina">
+          <div class="card-body">
+            <h5 class="card-title">Dicas para Criar Rotina Saudável</h5>
+            <p class="card-text text-muted small">Como manter bons hábitos mesmo com pouco tempo disponível.</p>
+            <a href="#" class="btn btn-outline-success btn-sm">Ver dicas</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="ebook.html" class="btn btn-success btn-lg">
+        <i class="fa-solid fa-book me-2"></i>Baixar Ebook Completo
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <small>&copy; 2025 Hábitos Saudáveis — Conteúdo gratuito para uma vida melhor.</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const nav = document.getElementById('mainNav');
+    const switchNavbar = () => {
+      const offset = window.scrollY;
+      if(offset > 60){
+        nav.classList.add('navbar-solid');
+        nav.classList.remove('navbar-transparent');
+      }else{
+        nav.classList.add('navbar-transparent');
+        nav.classList.remove('navbar-solid');
+      }
+    };
+    switchNavbar();
+    window.addEventListener('scroll', switchNavbar);
+  </script>
+</body>
+</html>

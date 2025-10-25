@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Habitos saudaveis</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand:#1abc9c;          /* cor destaque (pode ajustar) */
+      --dark:#0b132b;
+      --light:#ffffff;
+      --muted:#8da0ae;
+    }
+
+    /* Topbar */
+    .topbar{
+      background:#0f1c2f;
+      color:#cfe1ef;
+      font-size:.925rem;
+    }
+    .topbar a{ color:#cfe1ef; text-decoration:none; }
+    .topbar a:hover{ color:var(--brand); }
+
+    /* Navbar */
+    .navbar{
+      transition:all .3s ease;
+    }
+    .navbar-brand{
+      font-weight:800;
+      letter-spacing:.5px;
+    }
+    .navbar-brand .dot{
+      color:var(--brand);
+    }
+
+    /* Transparente no topo, sólida ao rolar */
+    .navbar-transparent{
+      background:rgba(11,19,43,.15);
+      backdrop-filter:saturate(180%) blur(8px);
+    }
+    .navbar-solid{
+      background:#0f1c2f !important;
+      box-shadow:0 6px 24px rgba(0,0,0,.25);
+    }
+
+    .navbar .nav-link{
+      color:var(--light);
+      font-weight:600;
+      padding: .75rem 1rem;
+    }
+    .navbar .nav-link:hover,
+    .navbar .nav-link:focus{
+      color:var(--brand);
+    }
+    .navbar .dropdown-menu{
+      border-radius:1rem;
+      overflow:hidden;
+      border:0;
+      box-shadow:0 12px 30px rgba(0,0,0,.25);
+    }
+    .navbar .dropdown-item{
+      padding:.7rem 1rem;
+      font-weight:500;
+    }
+    .btn-cta{
+      font-weight:700;
+      border-radius:999px;
+      padding:.6rem 1rem;
+      background:var(--brand);
+      border:0;
+      color:#062034;
+    }
+    .btn-cta:hover{ filter:brightness(1.05); }
+
+   .hero{
+      min-height:60vh;
+      background:
+        linear-gradient(180deg, rgba(11,19,43,.65), rgba(11,19,43,.85)),
+        url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      color:#eaf6ff;
+      display:grid;
+      place-items:center;
+      text-align:center;
+      padding:6rem 1rem 4rem;
+    }
+    .hero h1{ font-weight:900; }
+    .hero p{ color:#cfe1ef; max-width:720px; margin:0 auto; }
+
+    /* Footer */
+    footer{ background:#0f1c2f; color:#e2e8f0; text-align:center; padding:1rem; }
+    /* Carrossel */
+    .carousel-item img{
+      height: 70vh;
+      object-fit: cover;
+      filter: brightness(80%);
+    }
+    .carousel-caption{
+      background: rgba(0,0,0,0.4);
+      padding: 1rem 1.5rem;
+      border-radius: 1rem;
+    }
+    .carousel-caption h5{
+      font-weight:700;
+      color:#fff;
+    }
+    .carousel-caption p{
+      color:#e2e8f0;
+      font-size:1rem;
+    }
+
+    /* Sessões */
+    .section-title{
+      font-weight:800;
+      color:#0f1c2f;
+      margin-bottom:.25rem;
+    }
+    .section-subtitle{
+      color:var(--muted);
+      margin-bottom:2rem;
+    }
+
+    footer{ background:#0f1c2f; color:#e2e8f0; text-align:center; padding:1rem; }
+  
+
+
+    /* Espaço para compensar a navbar fixa */
+    body{ padding-top: 122px; } /* ~ topbar (40) + navbar (82) */
+    @media (max-width: 991.98px){
+      body{ padding-top: 96px; } /* altura menor no mobile */
+    }
+  </style>
+</head>
+<body class="bg-light">
+
+  <!-- Topbar -->
+  <div class="topbar py-2 d-none d-lg-block fixed-top">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex gap-4 align-items-center">
+        <span><i class="fa-solid fa-phone me-2"></i>(11) 93247-9833</span>
+        <a href="mailto:contato@seudominio.com"><i class="fa-solid fa-envelope me-2"></i>contato@seudominio.com</a>
+        <span><i class="fa-solid fa-location-dot me-2"></i>São Paulo / Itapevi</span>
+      </div>
+      <div class="d-flex gap-3">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top navbar-transparent">
+    <div class="container">
+      <a class="navbar-brand text-white" href="#">
+        Hábitos<span class="dot">Saudáveis</span>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav" aria-controls="offcanvasNav" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Desktop -->
+      <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="menu habitos.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="site exper.html">Dicas</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Acesso Gratuito</a></li>
+        <li class="nav-item"><a class="nav-link" href="ebook.html">Ebook</a></li>
+  
+            </ul>
+          </li>
+
+         
+         
+           
+
+          </li>
+        </ul>
+      </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carrossel -->
+<div id="carouselHabitos" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+  <div class="carousel-inner">
+    <!-- Alimentação saudável -->
+    <div class="carousel-item active">
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Pessoa se alimentando bem">
+      <div class="carousel-caption">
+        <h5>Alimente-se com equilíbrio</h5>
+        <p>Cuide do corpo e da mente com escolhas saudáveis no dia a dia.</p>
+      </div>
+    </div>
+
+    <!-- Bebendo água -->
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1570158268183-d296b2892211?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Pessoa bebendo água">
+      <div class="carousel-caption">
+        <h5>Hidratação é essencial</h5>
+        <p>Beba água ao longo do dia e sinta a diferença na disposição.</p>
+      </div>
+    </div>
+
+    <!-- Correndo -->
+    <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?q=80&w=1600&auto=format&fit=crop" class="d-block w-100" alt="Pessoa se alimentando bem">
+      <div class="carousel-caption">
+        <h5>Mova-se todos os dias</h5>
+        <p>Exercícios simples transformam sua energia e bem-estar.</p>
+      </div>
+    </div>
+
+    <!-- Meditando -->
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Pessoa meditando">
+      <div class="carousel-caption">
+        <h5>Equilíbrio mental</h5>
+        <p>Reserve momentos para relaxar e cuidar da mente.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Controles -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselHabitos" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselHabitos" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+  <!-- Seção de Pilares -->
+  <section class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="section-title">Nossos Pilares</h2>
+      <p class="section-subtitle">Os quatro fundamentos para uma vida saudável</p>
+
+      <div class="row g-4">
+        <div class="col-md-3">
+          <i class="fa-solid fa-apple-whole fa-3x text-success mb-3"></i>
+          <h5>Nutrição</h5>
+          <p class="text-muted">Alimentação equilibrada para energia e saúde.</p>
+        </div>
+        <div class="col-md-3">
+          <i class="fa-solid fa-dumbbell fa-3x text-primary mb-3"></i>
+          <h5>Exercício</h5>
+          <p class="text-muted">Rotina de treinos que cabe na sua vida.</p>
+        </div>
+        <div class="col-md-3">
+          <i class="fa-solid fa-bed fa-3x text-info mb-3"></i>
+          <h5>Descanso</h5>
+          <p class="text-muted">Sono de qualidade para recuperar corpo e mente.</p>
+        </div>
+        <div class="col-md-3">
+          <i class="fa-solid fa-heart fa-3x text-danger mb-3"></i>
+          <h5>Bem-estar</h5>
+          <p class="text-muted">Equilíbrio emocional e mental no dia a dia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <small>&copy; 2025 Hábitos Saudáveis - Cuide-se, seu bem maior é a vida.</small>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const nav = document.getElementById('mainNav');
+    const switchNavbar = () => {
+      const offset = window.scrollY;
+      if(offset > 60){
+        nav.classList.add('navbar-solid');
+        nav.classList.remove('navbar-transparent');
+      }else{
+        nav.classList.add('navbar-transparent');
+        nav.classList.remove('navbar-solid');
+      }
+    };
+    switchNavbar();
+    window.addEventListener('scroll', switchNavbar);
+  </script>
+</body>
+</html>
+  
+
+ 

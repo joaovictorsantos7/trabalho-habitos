@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hábitos Saudáveis</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FontAwesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand:#1abc9c;
+      --dark:#0b132b;
+      --light:#ffffff;
+      --muted:#8da0ae;
+    }
+    body{ background:#f8f9fa; color:#0f172a; }
+
+    .row.g-4 {
+  display: flex;
+  align-items: stretch;
+}
+.col-lg-8, .col-lg-4 {
+  display: flex;
+  flex-direction: column;
+}
+
+
+    /* Navbar */
+    .navbar{ background:#0f1c2f; }
+    .navbar .nav-link{ color:#fff; font-weight:600; }
+    .navbar .nav-link:hover{ color:var(--brand); }
+    .navbar-brand{ font-weight:800; color:#fff; }
+    .navbar-brand .dot{ color:var(--brand); }
+
+    
+  /* Ajusta o tamanho das calculadoras */
+  .calc-card {
+    background:#fff;
+    border-radius:1rem;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    padding:1rem 1.25rem;
+    margin-bottom:1.25rem;
+  }
+
+  .calc-card h3 {
+    font-size:1rem;
+    font-weight:600;
+    margin-bottom:.75rem;
+    border-bottom:1px solid #eee;
+    padding-bottom:.5rem;
+  }
+
+  .calc-card input {
+    border-radius:.5rem;
+    font-size:.9rem;
+  }
+
+  .calc-card button {
+    border-radius:.5rem;
+    font-weight:600;
+  }
+
+  /* Espaçamento para não ficar colado no accordion */
+  .accordion {
+    margin-top:2rem;
+  }
+
+
+
+    /* Cards */
+    .info-card{
+      background:#fff;
+      border-radius:1.25rem;
+      box-shadow:0 12px 32px rgba(0,0,0,.12);
+      padding:1.5rem;
+      height:100%;
+    }
+
+.info-card input {
+  border-radius: .50rem;
+  border: 1px solid #ddd;
+}
+
+.info-card button {
+  border-radius: .50rem;
+  font-weight: 30;
+}
+.info-card {
+  margin-bottom: 0.5rem !important;
+}
+.row.g-4 {
+  align-items: stretch;
+}
+
+    
+
+    /* Footer */
+    footer{ background:#0f1c2f; color:#e2e8f0; text-align:center; padding:1rem; }
+
+    /* Espaço para compensar a navbar fixa */
+    body{ padding-top: 122px; } /* ~ topbar (40) + navbar (82) */
+    @media (max-width: 991.98px){
+      body{ padding-top: 96px; } /* altura menor no mobile */
+    }
+
+    /* Timeline */
+    .timeline { position: relative; margin: 20px 0; padding: 0; list-style: none; }
+    .timeline::before { content: ''; position: absolute; top: 0; bottom: 0; width: 2px; background: var(--brand); left: 20px; }
+    .timeline li { position: relative; margin-bottom: 20px; padding-left: 50px; }
+    .timeline li::before { content: ''; position: absolute; width: 12px; height: 12px; background: var(--brand); border-radius: 50%; left: 15px; top: 5px; }
+  </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="menu habitos.html">Hábitos<span class="dot">Saudáveis</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="menu habitos.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link active" href="sobre.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="site exper.html">Dicas</a></li>
+           <li class="nav-item"><a class="nav-link" href="index.html">Acesso Gratuito</a></li>
+             <li class="nav-item"><a class="nav-link" href="ebook.html">Ebook</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ <!-- Conteúdo -->
+  <main class="container" style="padding-top:6rem; padding-bottom:1rem;">
+    <div class="text-center mb-5">
+      <h1 class="fw-bold">Hábitos Saudáveis</h1>
+      <p class="text-muted">Dicas práticas e fáceis de aplicar para cuidar do corpo e da mente todos os dias.</p>
+    </div>
+    <div class="row g-4">
+      <!-- Rotina diária -->
+      <div class="col-lg-8">
+        <div class="info-card">
+          <h2 class="h5 mb-3">Rotina diária simples</h2>
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="p-3 bg-light rounded">
+                <h3 class="h6">🍎 Alimentação equilibrada</h3>
+                <p class="text-muted mb-0">Prefira frutas, verduras, grãos integrais e proteínas magras.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-3 bg-light rounded">
+                <h3 class="h6">💧 Hidratação</h3>
+                <p class="text-muted mb-0">Beba água ao longo do dia — meta simples: 2 litros.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-3 bg-light rounded">
+                <h3 class="h6">🏃 Atividade física</h3>
+                <p class="text-muted mb-0">30 minutos de movimento diário: caminhada ou bicicleta.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-3 bg-light rounded">
+                <h3 class="h6">🛌 Sono de qualidade</h3>
+                <p class="text-muted mb-0">Durma 7–9 horas com rotina de sono consistente.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Calculadoras -->
+           <div class="col-lg-4">
+
+<div class="calc-card">
+  <h3 class="text-center">Calculadora de Calorias</h3>
+  
+  <input id="pesoCal" type="number" class="form-control mb-2" placeholder="Peso (kg)">
+  <input id="alturaCal" type="number" class="form-control mb-2" placeholder="Altura (cm)">
+  <input id="idadeCal" type="number" class="form-control mb-2" placeholder="Idade (anos)">
+  
+  <select id="atividade" class="form-select mb-2">
+    <option value="1.2">Sedentário</option>
+    <option value="1.375">Levemente ativo</option>
+    <option value="1.55">Moderadamente ativo</option>
+    <option value="1.725">Muito ativo</option>
+    <option value="1.9">Extremamente ativo</option>
+  </select>
+  
+  <button id="calcCal" class="btn w-100" style="background:var(--brand); color:#000;">Calcular</button>
+  
+  <p id="resultadoCal" class="text-muted mt-2 small text-center"></p>
+</div>
+
+<script>
+document.getElementById('calcCal').addEventListener('click', () => {
+  const peso = parseFloat(document.getElementById('pesoCal').value);
+  const altura = parseFloat(document.getElementById('alturaCal').value);
+  const idade = parseFloat(document.getElementById('idadeCal').value);
+  const atividade = parseFloat(document.getElementById('atividade').value);
+  const out = document.getElementById('resultadoCal');
+
+  if(!peso || !altura || !idade){ 
+    out.textContent = 'Preencha todos os campos corretamente.';
+    return;
+  }
+
+  // Fórmula de Harris-Benedict (média)
+  const tmb = 10 * peso + 6.25 * altura - 5 * idade + 5;
+  const calorias = tmb * atividade;
+
+  out.innerHTML = `Seu gasto diário estimado é de <strong>${calorias.toFixed(0)} kcal</strong>.`;
+});
+</script>
+
+
+
+  <div class="calc-card">
+    <h3 class="text-center">Calculadora de IMC</h3>
+    <form id="imcForm">
+      <div class="mb-2">
+        <input id="pesoImc" type="number" step="0.1" class="form-control" placeholder="Peso (kg)" required>
+      </div>
+      <div class="mb-2">
+        <input id="alturaImc" type="number" step="0.01" class="form-control" placeholder="Altura (m)" required>
+      </div>
+      <button type="submit" class="btn w-100" style="background:var(--brand); color:#000;">Calcular</button>
+    </form>
+    <div id="resultadoImc" class="text-muted small mt-2"></div>
+  </div>
+</div>
+
+
+    <!-- Accordion -->
+    <div class="info-card mt-4">
+      <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+              🍴 Alimentação saudável no dia a dia
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Café da manhã, lanches, almoço e jantar com foco em equilíbrio, frutas e proteínas magras.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+              🏋️ Exercícios para o dia a dia
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Agachamentos, pranchas e caminhadas 3 a 5 vezes por semana para saúde cardiovascular.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+              ⏳ Linha do tempo de hábitos
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              <ul class="timeline">
+                <li><strong>07:00</strong> – Beber água e alongar</li>
+                <li><strong>08:00</strong> – Café da manhã saudável</li>
+                <li><strong>12:00</strong> – Almoço equilibrado</li>
+                <li><strong>15:00</strong> – Caminhada rápida</li>
+                <li><strong>18:00</strong> – Jantar leve</li>
+                <li><strong>22:00</strong> – Relaxar e evitar telas</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <small>&copy; 2025 Hábitos Saudáveis - Cuide-se seu bem maior é a vida.</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+   
+  // Calculadora de Calorias
+  document.getElementById('calcCal').addEventListener('click', () => {
+    const peso = parseFloat(document.getElementById('pesoCal').value);
+    const altura = parseFloat(document.getElementById('alturaCal').value);
+    const idade = parseFloat(document.getElementById('idadeCal').value);
+    const atividade = parseFloat(document.getElementById('atividade').value);
+    const out = document.getElementById('resultadoCal');
+
+    if(!peso || !altura || !idade){ 
+      out.textContent = 'Preencha todos os campos corretamente.';
+      return;
+    }
+
+    // Fórmula de Harris-Benedict (média)
+    const tmb = 10 * peso + 6.25 * altura - 5 * idade + 5;
+    const calorias = tmb * atividade;
+
+    out.innerHTML = `Seu gasto diário estimado é de <strong>${calorias.toFixed(0)} kcal</strong>.`;
+  });
+
+  // Calculadora de IMC
+
+  document.getElementById('imcForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const peso = parseFloat(document.getElementById('pesoImc').value);
+    const altura = parseFloat(document.getElementById('alturaImc').value);
+    const out = document.getElementById('resultadoImc');
+    if(!peso || !altura){ 
+      out.textContent = 'Digite valores válidos.'; 
+      return; 
+    }
+    const imc = peso / (altura * altura);
+    let msg = '';
+    if(imc < 18.5) msg = 'Magreza';
+    else if(imc < 25) msg = 'Normal';
+    else if(imc < 30) msg = 'Sobrepeso';
+    else if(imc < 35) msg = 'Obesidade I';
+    else if(imc < 40) msg = 'Obesidade II';
+    else msg = 'Obesidade III';
+    out.textContent = `IMC: ${imc.toFixed(1)} (${msg})`;
+  });
+</script>
+
+
+   
+</body>
+</html>
